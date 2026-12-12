@@ -1,41 +1,26 @@
-# Computer Aided Engineering — Notes and Assignments
+# computer aided engineering — notes and assignments
 
-**Ezekiel Olaoluwa Kolapo**
-**IPE/22/0165** · Industrial and Production Engineering
-Federal University of Technology, Akure (FUTA)
+coursework notes and assignments, organised one folder per course.
 
-Coursework I kept from my 500-level courses: the Computer Aided
-Engineering assignment and notes, plus notes and written work from a few
-other courses. One folder per course.
+## ipe 507 — computer aided engineering
+cad/cam: cnc programming with g-codes and m-codes.
 
-## Contents
+- `ipe507-cnc-programming-assignment.tap` — a cnc g-code program that
+  profile-mills a short word one letter at a time: spindle on at 2000 rpm
+  (`m03 s2000`), each stroke cut 1 mm deep (`g01 z-1`) and lifted to 2 mm
+  of clearance between letters, then back to home and spindle off (`m05`).
+- `g-codes-and-m-codes-in-cnc-machining.pdf` — a reference note on what each
+  g-code and m-code does.
+- `comprehensive-note-on-g-and-m-codes.pdf` — a fuller note on the same.
 
-### IPE 507 — Computer Aided Engineering
-The CAD/CAM core: CNC programming with G-codes and M-codes.
+## ipe 515
+lecture notes. module one covers queuing problems and queuing theory —
+waiting lines, the `s = p − e` satisfaction model, and worked examples.
 
-- `ipe507-cnc-programming-assignment.tap` — my submitted assignment. G-code
-  that engraves the name **EZEKIEL** by profile-milling each letter: spindle
-  started at 2000 rpm (`M03 S2000`), each stroke cut 1 mm deep (`G01 Z-1`)
-  and retracted to 2 mm clearance between letters, then home and spindle off
-  (`M05`).
-- `g-codes-and-m-codes-in-cnc-machining.pdf` — my reference on what each
-  G-code and M-code does.
-- `comprehensive-note-on-g-and-m-codes.pdf` — fuller note on the same.
+## ipe 519 — work study and method measurement
+68 pages of scanned lecture notes on work study, method study and time study.
 
-### IPE 515
-Lecture notes. Module One covers queuing problems and queuing theory
-(waiting lines, the `S = P − E` satisfaction model, and worked examples).
-
-### IPE 519 — Work Study and Method Measurement
-Scanned lecture notes.
-
-### ENT 301 — Entrepreneurship
-`ent301-result-rectification-letter.docx` — the letter I wrote to request
-that my ENT 301 result be reflected in my record.
-
-## Notes
-
-- Industrial training (SIWES) is kept separately and is not in this repo.
-- Files authored by other students are not included here.
+## ent 301 — entrepreneurship
+`ent301-result-rectification-letter.docx` — a letter requesting that an
+ent 301 result be reflected in the academic record.
 </content>
-</invoke>
